@@ -1,3 +1,8 @@
+> [!CAUTION]
+> **This repository is deprecated and no longer maintained.**
+> 
+> Please get the latest version via [greybel-rs](https://github.com/ayecue/greybel-rs).
+
 # greybel-vs
 
 This toolkit provides essential tools for developing in GreyScript, the scripting language used in [Grey Hack](https://greyhackgame.com). The extension offers syntax highlighting, code execution, bundling, minification, and more to streamline GreyScript development in VSCode.
